@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debojyoti Saha | Senior Executive Biomedical Engineer</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2245%22 fill=%22%23763CAC%22/><text x=%2250%22 y=%2265%22 font-size=%2245%22 font-family=%22Arial%22 fill=%22white%22 font-weight=%22bold%22 text-anchor=%22middle%22>DS</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Preahvihear&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-deep: #11071F; 
+            --header-bg: #1A0B2E;
+            --accent-purple: #763CAC;
+            --accent-glow: #9857D3;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-deep);
+            color: #ffffff;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Animated Background Gradient */
+        .animated-bg-container {
+            position: fixed;
+            inset: 0;
+            z-index: -60;
+            background: linear-gradient(-45deg, #11071F, #1A0B2E, #230C3F, #11071F);
+            background-size: 400% 400%;
+            animation: move-gradient 15s ease infinite;
+        }
+
+        @keyframes move-gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .font-poppins { font-family: 'Poppins', sans-serif; }
+        .font-preahvihear { font-family: 'Preahvihear', sans-serif; }
+        .font-outfit { font-family: 'Outfit', sans-serif; }
+
+        .figma-exp-1 {
+            background: linear-gradient(110.49deg, #130428 19.95%, #251043 67.64%, #38126D 107.08%, #261045 156.61%, #190634 183.21%);
+            box-shadow: 4px 7px 26px rgba(0, 0, 0, 0.12);
+        }
+        .figma-exp-2 {
+            background: linear-gradient(95.56deg, #130428 0.58%, #251043 16.32%, #38126D 29.33%, #261045 45.66%, #190634 54.44%);
+            box-shadow: 4px 7px 26px rgba(0, 0, 0, 0.12);
+        }
+        .figma-exp-3 {
+            background: linear-gradient(149.88deg, #130428 37.22%, #251043 70.43%, #38126D 97.89%, #261045 132.38%, #190634 150.9%);
+            box-shadow: 4px 7px 26px rgba(0, 0, 0, 0.12);
+        }
+
+        .figma-glass {
+            background: radial-gradient(90.16% 143.01% at 15.32% 21.04%, rgba(105, 59, 147, 0.2) 0%, rgba(110, 191, 244, 0.0447917) 77.08%, rgba(70, 144, 213, 0) 100%);
+            background-blend-mode: overlay, normal;
+            backdrop-filter: blur(40px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+        }
+
+        .figma-glow-bg {
+            background: radial-gradient(50% 50% at 50% 50%, #763CAC 0%, rgba(50, 15, 133, 0) 100%);
+        }
+
+        .hero-avatar-glow {
+            background: radial-gradient(50% 50% at 50% 50%, #FFFFFF 17.71%, rgba(67, 67, 67, 0) 100%);
+        }
+
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .floating {
+            animation: floating 6s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .cursor-blink {
+            display: inline-block;
+            width: 2px;
+            height: 1em;
+            background: #9d4edd;
+            margin-left: 2px;
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink {
+            from, to { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #ffffff;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Enhanced Orbital Animations */
+        @keyframes orbit-inner {
+            from { transform: rotate(0deg) translateX(160px) rotate(0deg); }
+            to   { transform: rotate(360deg) translateX(160px) rotate(-360deg); }
+        }
+        @keyframes orbit-outer {
+            from { transform: rotate(0deg) translateX(280px) rotate(0deg); }
+            to   { transform: rotate(-360deg) translateX(280px) rotate(360deg); }
+        }
+        @keyframes orbit-far {
+            from { transform: rotate(0deg) translateX(380px) rotate(0deg); }
+            to   { transform: rotate(360deg) translateX(380px) rotate(-360deg); }
+        }
+        
+        .orbit-item {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            margin-left: -20px;
+            margin-top: -20px;
+            pointer-events: auto;
+        }
+
+        /* Hand-drawn circle effect */
+        .sketch-circle {
+            animation: dash 3s ease-in-out forwards;
+        }
+        @keyframes dash {
+            from { stroke-dashoffset: 800; }
+            to { stroke-dashoffset: 0; }
+        }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: var(--bg-deep); }
+        ::-webkit-scrollbar-thumb { background: #2C1250; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #4F228D; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+</head>
+<body>
+    <div class="animated-bg-container"></div>
+    <div id="root"></div>
+</body>
+</html>
