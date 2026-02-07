@@ -185,9 +185,10 @@ const App: React.FC = () => {
       
       {/* Background Gradients (Static assets, animated BG handled in index.html) */}
       <div className="fixed inset-0 -z-50 overflow-hidden pointer-events-none">
-        <div className="absolute top-[20%] left-[20%] w-[600px] h-[600px] figma-glow-bg opacity-20 blur-[100px]"></div>
-        <div className="absolute top-[50%] right-[10%] w-[600px] h-[600px] figma-glow-bg opacity-30 blur-[120px]"></div>
-        <div className="absolute bottom-[10%] left-[10%] w-[500px] h-[500px] figma-glow-bg opacity-10 blur-[100px]"></div>
+        <div className="absolute top-[10%] left-[15%] w-[600px] h-[600px] figma-glow-bg opacity-20 blur-[100px] animate-blob"></div>
+        <div className="absolute top-[40%] right-[5%] w-[700px] h-[700px] figma-glow-bg opacity-30 blur-[120px] animate-blob animation-delay-2000"></div>
+        <div className="absolute bottom-[5%] left-[5%] w-[500px] h-[500px] figma-glow-bg opacity-15 blur-[100px] animate-blob animation-delay-4000"></div>
+        <div className="absolute top-[70%] left-[50%] w-[400px] h-[400px] figma-glow-bg opacity-10 blur-[100px] animate-blob"></div>
       </div>
 
       {/* Header */}
